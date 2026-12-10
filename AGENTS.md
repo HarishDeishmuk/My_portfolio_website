@@ -28,3 +28,10 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+## Project rules
+
+- All portfolio copy and links live in `src/lib/portfolio-data.ts`; section components in `src/components/portfolio/` only render it. Why: content changes stay in one file.
+- Optional assets (portrait, resume, certificate images, project links) are nullable fields in that data file and the UI hides or falls back when they are null. Why: nothing may be fabricated.
+- The contact form submits through the server function in `src/lib/contact.functions.ts`, which validates with the shared schema in `src/lib/contact.ts` and inserts into `contact_submissions` (insert-only for visitors). Why: every message must be stored where the owner can read it.
+- The site is dark-only; colours come from the Indigo Night tokens in `src/styles.css`. Why: the brief fixes the palette.

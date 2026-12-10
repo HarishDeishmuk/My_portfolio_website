@@ -4,7 +4,7 @@ Implement exactly the screenshot and nothing else
 
 This project was built with [Lovable](https://lovable.dev).
 
-## Build with Lovable
+## Build it own
 
 Continue developing this project in the [Lovable editor](https://lovable.dev/projects/8f50c997-158c-4432-b2fe-2204f7767150).
 
